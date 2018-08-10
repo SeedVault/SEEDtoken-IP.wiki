@@ -1,1 +1,1 @@
-[Seed Token Company Website](https://seedtoken.io)
+[Seed Token Project Website](https://seedtoken.io)
